@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>数独小达人</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>🎯 数独小达人</h1>
+      <div class="stars" title="我的星星">⭐ <span id="starCount">0</span></div>
+    </header>
+
+    <nav class="levels" id="levels">
+      <button class="level active" data-size="4"><span class="l-emoji">😊</span>简单<small>4×4</small></button>
+      <button class="level" data-size="6"><span class="l-emoji">🤔</span>中等<small>6×6</small></button>
+      <button class="level" data-size="9"><span class="l-emoji">🏆</span>挑战<small>9×9</small></button>
+    </nav>
+
+    <main class="board-wrap">
+      <div id="board" class="board size-4"></div>
+    </main>
+
+    <div class="pad" id="pad"></div>
+
+    <div class="controls">
+      <button id="btnErase" class="ctrl">🧽 擦除</button>
+      <button id="btnHint" class="ctrl">💡 提示</button>
+      <button id="btnNew" class="ctrl ctrl-primary">🔄 新游戏</button>
+    </div>
+
+    <section class="badges">
+      <h2>🏆 奖杯墙</h2>
+      <div id="badgeWall"></div>
+    </section>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <div id="winOverlay" class="overlay hidden">
+    <div class="win-card">
+      <div class="win-emoji" id="winEmoji">🎉</div>
+      <h2>太棒了！</h2>
+      <p id="winText">你完成了数独！</p>
+      <p class="win-star">⭐ +1</p>
+      <button id="btnNext">再来一局</button>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
